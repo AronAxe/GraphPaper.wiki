@@ -1,10 +1,10 @@
-> GraphPaper 0.3.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
+> GraphPaper 0.3.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
 
 # GraphPaper documentation
 
 **A studio for connected thought.** GraphPaper brings source material, graph exploration and a writing desk into one local-first Windows application.
 
-These guides describe **GraphPaper 0.3.0**. The [release page](https://github.com/AronAxe/GraphPaper/releases/latest) provides the current Windows download; [CHANGELOG](https://github.com/AronAxe/GraphPaper/blob/main/CHANGELOG.md) records version history. The same guides are published in the [GitHub wiki](https://github.com/AronAxe/GraphPaper/wiki).
+These guides describe **GraphPaper 0.3.1**. The [release page](https://github.com/AronAxe/GraphPaper/releases/latest) provides the current Windows download; [CHANGELOG](https://github.com/AronAxe/GraphPaper/blob/main/CHANGELOG.md) records version history. The same guides are published in the [GitHub wiki](https://github.com/AronAxe/GraphPaper/wiki).
 
 ## Start here
 

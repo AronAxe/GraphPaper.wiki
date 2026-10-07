@@ -1,4 +1,4 @@
-> GraphPaper 0.3.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/CONNECTIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/CONNECTIONS.md)
+> GraphPaper 0.3.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/CONNECTIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/CONNECTIONS.md)
 
 # Models, authentication and reasoning
 
@@ -68,3 +68,7 @@ Cloud generation requires explicit permission to send project material. URL impo
 Advanced settings include maximum requests per job, output-token cap, context budget in **characters**, candidate count and request timeout. A request limit is not a monetary cap. Provider-reported cost is displayed when supplied; missing cost stays unknown. Cancellation cannot undo a request already submitted.
 
 Never put keys into prompts, screenshots, issue reports or project documents. [Credential storage and privacy →](https://github.com/AronAxe/GraphPaper/wiki/Privacy-and-Security)
+
+## External Graphify in 0.3.1
+
+Choose **Graphify (external process)** under Advanced limits & Graphify. Leave the custom path blank for the included Windows runtime. **Check Graphify runtime** does not call a model. The external action now uses this same provider connection, including Codex OAuth, with the extraction-role model and reasoning setting. [Detailed setup and distribution](https://github.com/AronAxe/GraphPaper/blob/main/docs/UPDATE-0.3.1.md).

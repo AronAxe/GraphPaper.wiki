@@ -1,4 +1,4 @@
-> GraphPaper 0.3.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
+> GraphPaper 0.3.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
 
 # Windows installation and upgrades
 
@@ -48,3 +48,7 @@ Normal compiled-release users do not need the `.vbs` launcher, the optional publ
 The normal log directory is `%LOCALAPPDATA%\GraphPaper`. Logs may contain diagnostics; inspect them before sharing. Do not upload the full data directory or credential files to an issue.
 
 For model, import and manuscript problems, continue with [Troubleshooting](https://github.com/AronAxe/GraphPaper/wiki/Troubleshooting). For developer builds and native checks, see [Releases and packaging](https://github.com/AronAxe/GraphPaper/wiki/Releases-and-Packaging).
+
+## External Graphify in 0.3.1
+
+The 0.3.1 Windows package includes the public Graphify runtime and its dependencies. No separate Graphify installation is required. Clear an old custom executable path to select the included runtime; custom paths are never silently overridden. [Detailed setup and distribution](https://github.com/AronAxe/GraphPaper/blob/main/docs/UPDATE-0.3.1.md).
