@@ -1,0 +1,30 @@
+## GraphPaper
+
+[Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest)
+
+### Start here
+
+- [Home](https://github.com/AronAxe/GraphPaper/wiki/Home)
+- [Getting Started](https://github.com/AronAxe/GraphPaper/wiki/Getting-Started)
+- [Windows Installation](https://github.com/AronAxe/GraphPaper/wiki/Windows-Installation)
+- [Models and Reasoning](https://github.com/AronAxe/GraphPaper/wiki/Models-and-Reasoning)
+### Writing workflows
+
+- [Nonfiction Workflow](https://github.com/AronAxe/GraphPaper/wiki/Nonfiction-Workflow)
+- [Fiction Workflow](https://github.com/AronAxe/GraphPaper/wiki/Fiction-Workflow)
+- [Science Workflow](https://github.com/AronAxe/GraphPaper/wiki/Science-Workflow)
+### Studio guides
+
+- [Projects and Sources](https://github.com/AronAxe/GraphPaper/wiki/Projects-and-Sources)
+- [Graph Exploration and JEV](https://github.com/AronAxe/GraphPaper/wiki/Graph-Exploration-and-JEV)
+- [Author Voice and Prose Tools](https://github.com/AronAxe/GraphPaper/wiki/Author-Voice-and-Prose-Tools)
+- [Exports and APA](https://github.com/AronAxe/GraphPaper/wiki/Exports-and-APA)
+### Reference
+
+- [Privacy and Security](https://github.com/AronAxe/GraphPaper/wiki/Privacy-and-Security)
+- [Troubleshooting](https://github.com/AronAxe/GraphPaper/wiki/Troubleshooting)
+- [Architecture](https://github.com/AronAxe/GraphPaper/wiki/Architecture)
+- [Integration Reference](https://github.com/AronAxe/GraphPaper/wiki/Integration-Reference)
+- [Validation and Quality](https://github.com/AronAxe/GraphPaper/wiki/Validation-and-Quality)
+- [Development](https://github.com/AronAxe/GraphPaper/wiki/Development)
+- [Releases and Packaging](https://github.com/AronAxe/GraphPaper/wiki/Releases-and-Packaging)

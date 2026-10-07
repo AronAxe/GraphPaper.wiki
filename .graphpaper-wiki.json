@@ -1,0 +1,26 @@
+{
+  "repository": "AronAxe/GraphPaper",
+  "docs_version": "0.3.0",
+  "files": {
+    "Architecture.md": "392c5aedd498c5f7da168855c0ac9d226760197fa9b974398123de1f9002894f",
+    "Author-Voice-and-Prose-Tools.md": "a62c68688e5d73138422d729f4cc6af988262152367dec50b42174483f9b694f",
+    "Development.md": "1df1826979847e86e267e9865c280f4aeaa6a97ad27e88d8a2abc8b0b5c1eda4",
+    "Exports-and-APA.md": "ac10cf2a94843a4857fc4587cc793edad881c10638a620d4fe64c3384792f0b1",
+    "Fiction-Workflow.md": "bf35177787c9d792d6a2df32ddebdad6d976ca47deabe97845fa617ebb8fc1b5",
+    "Getting-Started.md": "5d84cfe725dc183df3582a2528913896720bf387b15b6ae5f3361e58ccd6ddf0",
+    "Graph-Exploration-and-JEV.md": "4a5aef2149b4a3256782a56af5610a49bb96af2a77e61ec567b83872f5d05a1b",
+    "Home.md": "f8c2e2f8cdfa928fac2d50e24c7cd78b54c1472ddc0c2c1cd5906b454f69dc25",
+    "Integration-Reference.md": "74e29cec71a72a8d238a2b49f5a3c95c9620cdfd8d8c68d6e560a65326464d80",
+    "Models-and-Reasoning.md": "8d56c77069e4cf78280f61cb03b2a453105eddac57d8522915663ce6a739d8ff",
+    "Nonfiction-Workflow.md": "2cedf1705e505c0086a603d31b067f40e437618ee869dbd685b425877230cf38",
+    "Privacy-and-Security.md": "d2f10fa1613d708065a5bac62310c463e79cff54b5284347f8bf2009b51e690b",
+    "Projects-and-Sources.md": "36aa7e9ff2abeedf99056f8c77aeff2aade983b43b06746942588f90731e70b0",
+    "Releases-and-Packaging.md": "bc530e5674f344e3fa59b87e55dddc7b35ff25acf04151cab29abc34f99efe9e",
+    "Science-Workflow.md": "e5530dd8b1e30d7152e4d69b46032d3c92282a7cc228de7106b6bcfbc86a2b78",
+    "Troubleshooting.md": "a6fb2b723a18f4cbd91bcd704b4698ba23ce6b5b0a431dc3b0f6dc445203610d",
+    "Validation-and-Quality.md": "251bf7b47f3439e11f6c54c122ab614b76b4107657f0fb480ea03898e7adf2f4",
+    "Windows-Installation.md": "cbd71436f0d3ef40238fea6fc1c2ad387c9416b5a692cd6c720c64e8bbe0275c",
+    "_Footer.md": "a08b32af2ffa66db1ee56b65eae5a64bf0acdefaa7d9529533a768883852e586",
+    "_Sidebar.md": "f33df649b49766d6cb269d7573f1ac8e70f4aff161e658152c69f3800f2cfc81"
+  }
+}
