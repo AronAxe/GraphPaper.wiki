@@ -11,6 +11,7 @@
 ### Writing workflows
 
 - [Nonfiction Workflow](https://github.com/AronAxe/GraphPaper/wiki/Nonfiction-Workflow)
+- [Polemic and Authorial Intent](https://github.com/AronAxe/GraphPaper/wiki/Polemic-and-Authorial-Intent)
 - [Fiction Workflow](https://github.com/AronAxe/GraphPaper/wiki/Fiction-Workflow)
 - [Science Workflow](https://github.com/AronAxe/GraphPaper/wiki/Science-Workflow)
 ### Studio guides

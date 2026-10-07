@@ -1,4 +1,4 @@
-> GraphPaper 0.3.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/FICTION.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/FICTION.md)
+> GraphPaper 0.4.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/FICTION.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/FICTION.md)
 
 # Fiction workflow
 

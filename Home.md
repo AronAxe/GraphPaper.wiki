@@ -1,10 +1,10 @@
-> GraphPaper 0.3.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
+> GraphPaper 0.4.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
 
 # GraphPaper documentation
 
 **A studio for connected thought.** GraphPaper brings source material, graph exploration and a writing desk into one local-first Windows application.
 
-These guides describe **GraphPaper 0.3.1**. The [release page](https://github.com/AronAxe/GraphPaper/releases/latest) provides the current Windows download; [CHANGELOG](https://github.com/AronAxe/GraphPaper/blob/main/CHANGELOG.md) records version history. The same guides are published in the [GitHub wiki](https://github.com/AronAxe/GraphPaper/wiki).
+These guides describe **GraphPaper 0.4.0**. The [release page](https://github.com/AronAxe/GraphPaper/releases/latest) provides the current Windows download; [CHANGELOG](https://github.com/AronAxe/GraphPaper/blob/main/CHANGELOG.md) records version history. The same guides are published in the [GitHub wiki](https://github.com/AronAxe/GraphPaper/wiki).
 
 ## Start here
 
@@ -14,6 +14,7 @@ These guides describe **GraphPaper 0.3.1**. The [release page](https://github.co
 | Upgrade Windows or use the source edition | [Windows installation](https://github.com/AronAxe/GraphPaper/wiki/Windows-Installation) |
 | Use ChatGPT sign-in, API models or deeper reasoning | [Models and reasoning](https://github.com/AronAxe/GraphPaper/wiki/Models-and-Reasoning) |
 | Write an essay or researched article | [Nonfiction workflow](https://github.com/AronAxe/GraphPaper/wiki/Nonfiction-Workflow) |
+| Make a forceful argument without forced neutrality | [Polemic and authorial intent](https://github.com/AronAxe/GraphPaper/wiki/Polemic-and-Authorial-Intent) |
 | Develop a story and preserve its canon | [Fiction workflow](https://github.com/AronAxe/GraphPaper/wiki/Fiction-Workflow) |
 | Search scholarly literature and write a manuscript | [Science workflow](https://github.com/AronAxe/GraphPaper/wiki/Science-Workflow) |
 
