@@ -29,3 +29,6 @@
 - [Validation and Quality](https://github.com/AronAxe/GraphPaper/wiki/Validation-and-Quality)
 - [Development](https://github.com/AronAxe/GraphPaper/wiki/Development)
 - [Releases and Packaging](https://github.com/AronAxe/GraphPaper/wiki/Releases-and-Packaging)
+### Studio guides
+
+- [Reusable Voice Graphs](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs)

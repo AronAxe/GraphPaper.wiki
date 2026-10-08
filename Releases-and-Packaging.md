@@ -1,4 +1,4 @@
-> GraphPaper 0.4.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/PUBLISHING.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/PUBLISHING.md)
+> GraphPaper 0.5.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/PUBLISHING.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/PUBLISHING.md)
 
 # Releases and Windows packaging
 

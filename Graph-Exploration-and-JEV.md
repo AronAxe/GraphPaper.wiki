@@ -1,4 +1,4 @@
-> GraphPaper 0.4.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GRAPH-AND-JEV.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GRAPH-AND-JEV.md)
+> GraphPaper 0.5.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GRAPH-AND-JEV.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GRAPH-AND-JEV.md)
 
 # Graph exploration, Graphify and JEV
 
