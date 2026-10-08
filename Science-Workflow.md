@@ -1,6 +1,9 @@
-> GraphPaper 0.5.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SCIENCE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SCIENCE.md)
+> GraphPaper 0.6.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SCIENCE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SCIENCE.md)
 
 # Science: from literature search to manuscript
+
+![Actual v0.6 research desk; these records are synthetic test fixtures.](https://raw.githubusercontent.com/AronAxe/GraphPaper/main/docs/images/research-v0.6.webp)
+*Actual v0.6 research desk; these records are synthetic test fixtures. [Capture details](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour).*
 
 Science is a separate project mode for scholarly discovery, documented screening, evidence appraisal and academic writing. The default output is an **evidence-led narrative review**: real secondary research, not a fabricated new experiment.
 

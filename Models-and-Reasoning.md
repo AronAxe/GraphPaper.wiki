@@ -1,4 +1,4 @@
-> GraphPaper 0.5.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/CONNECTIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/CONNECTIONS.md)
+> GraphPaper 0.6.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/CONNECTIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/CONNECTIONS.md)
 
 # Models, authentication and reasoning
 
@@ -55,6 +55,8 @@ Higher effort can increase latency and token consumption. It does not set the ma
 
 JEV has its own **Auto, OpenRouter, TypeSafe or Off** selector. Auto prefers an available OpenRouter credential, then direct TypeSafe. It does not silently switch routes after a failed paid request.
 
+The application preflights serialized request size and automatically batches decisions. Voice training articles are excluded from those requests; optional decisions that cannot fit stay unscored. [Request-sizing behavior](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs#why-jev-no-longer-receives-the-whole-heap).
+
 Without JEV, writing remains available and graph candidates are explicitly unscored. Codex OAuth does not include a JEV connection. [JEV’s role in the workflow →](https://github.com/AronAxe/GraphPaper/wiki/Graph-Exploration-and-JEV)
 
 ## Scholarly database keys
@@ -69,6 +71,6 @@ Advanced settings include maximum requests per job, output-token cap, context bu
 
 Never put keys into prompts, screenshots, issue reports or project documents. [Credential storage and privacy →](https://github.com/AronAxe/GraphPaper/wiki/Privacy-and-Security)
 
-## External Graphify in 0.3.1
+## External Graphify
 
 Choose **Graphify (external process)** under Advanced limits & Graphify. Leave the custom path blank for the included Windows runtime. **Check Graphify runtime** does not call a model. The external action now uses this same provider connection, including Codex OAuth, with the extraction-role model and reasoning setting. [Detailed setup and distribution](https://github.com/AronAxe/GraphPaper/blob/main/docs/UPDATE-0.3.1.md).

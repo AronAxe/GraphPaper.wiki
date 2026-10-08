@@ -1,4 +1,4 @@
-> GraphPaper 0.5.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
+> GraphPaper 0.6.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
 
 # Windows installation and upgrades
 
@@ -23,7 +23,11 @@ A SmartScreen warning about an unsigned binary is not a validation result. Check
 
 The executable folder is separate from the normal data directory, `%LOCALAPPDATA%\GraphPaper`. Existing projects, revisions, settings and credentials are not overwritten by extracting a new application. Back up important work before upgrading.
 
-The native bridge and save-on-close corrections introduced in 0.2.1 remain in 0.3.0. Use the latest release rather than the affected 0.2.0 executable.
+The native bridge and save-on-close corrections introduced in 0.2.1 remain in 0.6.0. Use the latest release rather than the affected 0.2.0 executable.
+
+## Existing graphs and voices in v0.6
+
+Open the same project data directory; the redesign does not require re-extraction or re-uploading sources. The new Graph tab supplies 3D/2D navigation and manual editing. Save an existing learned voice as a reusable graph without another model call. Project files and the global voice library remain separate from the extracted application folder. [Graph studio](https://github.com/AronAxe/GraphPaper/wiki/Spatial-Graph-Studio) · [Reusable voices](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs).
 
 ## Source edition
 
@@ -49,6 +53,6 @@ The normal log directory is `%LOCALAPPDATA%\GraphPaper`. Logs may contain diagno
 
 For model, import and manuscript problems, continue with [Troubleshooting](https://github.com/AronAxe/GraphPaper/wiki/Troubleshooting). For developer builds and native checks, see [Releases and packaging](https://github.com/AronAxe/GraphPaper/wiki/Releases-and-Packaging).
 
-## External Graphify in 0.3.1
+## External Graphify
 
-The 0.3.1 Windows package includes the public Graphify runtime and its dependencies. No separate Graphify installation is required. Clear an old custom executable path to select the included runtime; custom paths are never silently overridden. [Detailed setup and distribution](https://github.com/AronAxe/GraphPaper/blob/main/docs/UPDATE-0.3.1.md).
+The current Windows package includes the public Graphify runtime and its dependencies. No separate Graphify installation is required. Clear an old custom executable path to select the included runtime; custom paths are never silently overridden. [Detailed setup and distribution](https://github.com/AronAxe/GraphPaper/blob/main/docs/UPDATE-0.3.1.md).

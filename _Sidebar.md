@@ -5,9 +5,11 @@
 ### Start here
 
 - [Home](https://github.com/AronAxe/GraphPaper/wiki/Home)
+- [Visual Tour](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour)
 - [Getting Started](https://github.com/AronAxe/GraphPaper/wiki/Getting-Started)
 - [Windows Installation](https://github.com/AronAxe/GraphPaper/wiki/Windows-Installation)
 - [Models and Reasoning](https://github.com/AronAxe/GraphPaper/wiki/Models-and-Reasoning)
+- [Frequently Asked Questions](https://github.com/AronAxe/GraphPaper/wiki/Frequently-Asked-Questions)
 ### Writing workflows
 
 - [Nonfiction Workflow](https://github.com/AronAxe/GraphPaper/wiki/Nonfiction-Workflow)
@@ -17,7 +19,9 @@
 ### Studio guides
 
 - [Projects and Sources](https://github.com/AronAxe/GraphPaper/wiki/Projects-and-Sources)
+- [Spatial Graph Studio](https://github.com/AronAxe/GraphPaper/wiki/Spatial-Graph-Studio)
 - [Graph Exploration and JEV](https://github.com/AronAxe/GraphPaper/wiki/Graph-Exploration-and-JEV)
+- [Reusable Voice Graphs](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs)
 - [Author Voice and Prose Tools](https://github.com/AronAxe/GraphPaper/wiki/Author-Voice-and-Prose-Tools)
 - [Exports and APA](https://github.com/AronAxe/GraphPaper/wiki/Exports-and-APA)
 ### Reference
@@ -29,6 +33,3 @@
 - [Validation and Quality](https://github.com/AronAxe/GraphPaper/wiki/Validation-and-Quality)
 - [Development](https://github.com/AronAxe/GraphPaper/wiki/Development)
 - [Releases and Packaging](https://github.com/AronAxe/GraphPaper/wiki/Releases-and-Packaging)
-### Studio guides
-
-- [Reusable Voice Graphs](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs)
