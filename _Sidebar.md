@@ -21,6 +21,7 @@
 - [Projects and Sources](https://github.com/AronAxe/GraphPaper/wiki/Projects-and-Sources)
 - [Spatial Graph Studio](https://github.com/AronAxe/GraphPaper/wiki/Spatial-Graph-Studio)
 - [Graph Exploration and JEV](https://github.com/AronAxe/GraphPaper/wiki/Graph-Exploration-and-JEV)
+- [System One](https://github.com/AronAxe/GraphPaper/wiki/System-One)
 - [Reusable Voice Graphs](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs)
 - [Author Voice and Prose Tools](https://github.com/AronAxe/GraphPaper/wiki/Author-Voice-and-Prose-Tools)
 - [Exports and APA](https://github.com/AronAxe/GraphPaper/wiki/Exports-and-APA)

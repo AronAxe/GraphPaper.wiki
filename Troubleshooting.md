@@ -1,4 +1,4 @@
-> GraphPaper 0.6.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/TROUBLESHOOTING.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/TROUBLESHOOTING.md)
+> GraphPaper 0.7.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/TROUBLESHOOTING.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/TROUBLESHOOTING.md)
 
 # Troubleshooting
 
