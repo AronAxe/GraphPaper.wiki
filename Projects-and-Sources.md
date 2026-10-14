@@ -1,4 +1,4 @@
-> GraphPaper 0.7.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/PROJECTS-AND-SOURCES.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/PROJECTS-AND-SOURCES.md)
+> GraphPaper 0.7.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/PROJECTS-AND-SOURCES.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/PROJECTS-AND-SOURCES.md)
 
 # Projects, sources and folders
 

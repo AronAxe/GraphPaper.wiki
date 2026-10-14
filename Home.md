@@ -1,10 +1,10 @@
-> GraphPaper 0.7.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
+> GraphPaper 0.7.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
 
 # GraphPaper documentation
 
 **Connect your sources. Find your angle. Write in your own voice.**
 
-These guides cover **GraphPaper 0.7.0**: the System One decision studio, ink-blue interface, real graph-paper sidebar, spatial graph editor, four writing modes and reusable voice graphs. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [System One guide](https://github.com/AronAxe/GraphPaper/wiki/System-One) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour) · [Version history](https://github.com/AronAxe/GraphPaper/blob/main/CHANGELOG.md).
+These guides cover **GraphPaper 0.7.1**: the System One decision studio, ink-blue interface, real graph-paper sidebar, spatial graph editor, four writing modes and reusable voice graphs. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [System One guide](https://github.com/AronAxe/GraphPaper/wiki/System-One) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour) · [Version history](https://github.com/AronAxe/GraphPaper/blob/main/CHANGELOG.md).
 
 ## Start here
 
