@@ -9,6 +9,7 @@
 - [Getting Started](https://github.com/AronAxe/GraphPaper/wiki/Getting-Started)
 - [Windows Installation](https://github.com/AronAxe/GraphPaper/wiki/Windows-Installation)
 - [Models and Reasoning](https://github.com/AronAxe/GraphPaper/wiki/Models-and-Reasoning)
+- [Connect an AI Agent](https://github.com/AronAxe/GraphPaper/wiki/Connect-an-AI-Agent)
 - [Frequently Asked Questions](https://github.com/AronAxe/GraphPaper/wiki/Frequently-Asked-Questions)
 ### Writing workflows
 

@@ -1,4 +1,4 @@
-> GraphPaper 0.7.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/POLEMIC.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/POLEMIC.md)
+> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/POLEMIC.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/POLEMIC.md)
 
 # Polemic, argument and authorial intent
 
@@ -52,6 +52,10 @@ Enabled current writing samples reach the angle stage even when a learned profil
 The review panel can report **authorial fidelity** separately from source support. It can flag an irrelevant caveat or a softened conclusion as editorial drift. Automatic revision acceptance is asked to preserve thesis, force and voice; a more moderate or polite result is not automatically a better result.
 
 Humanize and Deslop follow the same intent. Their fidelity critic also sees the brief and voice. A changed stance counts as a meaning warning, and a candidate prepared under an earlier brief or voice cannot silently overwrite the current draft.
+
+## Check references and export
+
+Open **Preview** or **Split** in the writing desk to check numbered citations and the reference list. Click a citation to read its source and resolve any IDs marked as missing or excluded. Use **Export draft** to save a PDF or Word document with the same references. [Export guide](https://github.com/AronAxe/GraphPaper/wiki/Exports-and-APA)
 
 ## Scope
 

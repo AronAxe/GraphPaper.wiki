@@ -1,4 +1,4 @@
-> GraphPaper 0.7.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
+> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
 
 # Windows installation and upgrades
 

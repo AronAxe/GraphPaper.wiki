@@ -1,10 +1,10 @@
-> GraphPaper 0.7.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
+> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
 
 # GraphPaper documentation
 
 **Connect your sources. Find your angle. Write in your own voice.**
 
-These guides cover **GraphPaper 0.7.1**: the System One decision studio, ink-blue interface, real graph-paper sidebar, spatial graph editor, four writing modes and reusable voice graphs. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [System One guide](https://github.com/AronAxe/GraphPaper/wiki/System-One) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour) · [Version history](https://github.com/AronAxe/GraphPaper/blob/main/CHANGELOG.md).
+These guides cover **GraphPaper 0.8.0**. Connect a local agent to your workspace, check numbered citations in Nonfiction or Polemic, and save a PDF or Word draft with its references. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [Release notes](https://github.com/AronAxe/GraphPaper/blob/main/docs/RELEASE-0.8.0.md) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour)
 
 ## Start here
 
@@ -15,6 +15,7 @@ These guides cover **GraphPaper 0.7.1**: the System One decision studio, ink-blu
 | Finish a first project | [Getting started](https://github.com/AronAxe/GraphPaper/wiki/Getting-Started) |
 | Install or upgrade without losing work | [Windows installation](https://github.com/AronAxe/GraphPaper/wiki/Windows-Installation) |
 | Choose models, Codex sign-in and reasoning depth | [Models and reasoning](https://github.com/AronAxe/GraphPaper/wiki/Models-and-Reasoning) |
+| Connect a local AI agent over MCP | [Connect an AI agent](https://github.com/AronAxe/GraphPaper/wiki/Connect-an-AI-Agent) |
 | Get a quick answer about graphs, voices or costs | [Frequently asked questions](https://github.com/AronAxe/GraphPaper/wiki/Frequently-Asked-Questions) |
 
 ## Choose your writing workflow
@@ -38,7 +39,7 @@ These guides cover **GraphPaper 0.7.1**: the System One decision studio, ink-blu
 | [System One](https://github.com/AronAxe/GraphPaper/wiki/System-One) | Decision receipts, source selection, fidelity repair, research triage, feedback, local preference learning and approved routing |
 | [Reusable voice graphs](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs) | Save a voice once, train separately, edit its graph, reuse it and inspect overlays |
 | [Author voice and prose tools](https://github.com/AronAxe/GraphPaper/wiki/Author-Voice-and-Prose-Tools) | Style direction, Humanize, Deslop, comparison and explicit acceptance |
-| [Exports and APA](https://github.com/AronAxe/GraphPaper/wiki/Exports-and-APA) | Word, Markdown, HTML, project backups and scientific export packages |
+| [Exports and APA](https://github.com/AronAxe/GraphPaper/wiki/Exports-and-APA) | Cited PDF and Word manuscripts, Markdown, HTML, backups and scientific export packages |
 
 ## Try it without model calls
 

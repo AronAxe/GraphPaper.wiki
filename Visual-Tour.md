@@ -1,4 +1,4 @@
-> GraphPaper 0.7.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VISUAL-TOUR.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VISUAL-TOUR.md)
+> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VISUAL-TOUR.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VISUAL-TOUR.md)
 
 # Visual tour: GraphPaper 0.6.0
 
