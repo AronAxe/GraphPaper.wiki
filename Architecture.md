@@ -1,4 +1,4 @@
-> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/ARCHITECTURE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/ARCHITECTURE.md)
+> GraphPaper 0.8.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/ARCHITECTURE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/ARCHITECTURE.md)
 
 # Architecture
 

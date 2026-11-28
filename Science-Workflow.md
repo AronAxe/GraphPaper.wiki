@@ -1,4 +1,4 @@
-> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SCIENCE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SCIENCE.md)
+> GraphPaper 0.8.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SCIENCE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SCIENCE.md)
 
 # Science: from literature search to manuscript
 

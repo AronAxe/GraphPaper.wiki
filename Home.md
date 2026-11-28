@@ -1,10 +1,10 @@
-> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
+> GraphPaper 0.8.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
 
 # GraphPaper documentation
 
 **Connect your sources. Find your angle. Write in your own voice.**
 
-These guides cover **GraphPaper 0.8.0**. Connect a local agent to your workspace, check numbered citations in Nonfiction or Polemic, and save a PDF or Word draft with its references. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [Release notes](https://github.com/AronAxe/GraphPaper/blob/main/docs/RELEASE-0.8.0.md) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour)
+These guides cover **GraphPaper 0.8.1**. Humanize now checks 26 contextual writing patterns, audits its first rewrite, and makes a final revision when needed. Connect a local agent to the same writing tools, inspect cited manuscripts, and save PDF or Word drafts. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [Release notes](https://github.com/AronAxe/GraphPaper/blob/main/docs/RELEASE-0.8.1.md) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour)
 
 ## Start here
 

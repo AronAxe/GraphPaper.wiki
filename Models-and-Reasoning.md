@@ -1,4 +1,4 @@
-> GraphPaper 0.8.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/CONNECTIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/CONNECTIONS.md)
+> GraphPaper 0.8.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/CONNECTIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/CONNECTIONS.md)
 
 # Models, authentication and reasoning
 
