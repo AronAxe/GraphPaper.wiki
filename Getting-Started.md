@@ -1,8 +1,10 @@
-> GraphPaper 0.9.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GETTING-STARTED.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GETTING-STARTED.md)
+> GraphPaper 0.10.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GETTING-STARTED.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GETTING-STARTED.md)
 
 # Getting started
 
 This guide takes you from a downloaded application to an editable first draft. For installation problems, use [Windows setup](https://github.com/AronAxe/GraphPaper/wiki/Windows-Installation) or [Troubleshooting](https://github.com/AronAxe/GraphPaper/wiki/Troubleshooting).
+
+You can create a project, search research databases, add your own material and edit manually **before connecting an AI model**. Basic database search and OpenAlex meaning search need neither a writing-model key nor JEV. Connect a model when you want extraction, generated prose, query planning or other AI actions.
 
 ## 1. Open the Windows application
 
@@ -10,9 +12,9 @@ Download `GraphPaper-v<version>-Windows-x64.zip` from [GitHub Releases](https://
 
 The compiled edition includes Python and the official Codex runtime. It needs Edge WebView2, but no Python installation or terminal workflow. GitHub’s automatic “Source code” downloads are a different edition. See [Windows](https://github.com/AronAxe/GraphPaper/wiki/Windows-Installation) for that route.
 
-## 2. Choose a writing connection
+## 2. Choose a writing connection when needed
 
-Open **Connections & settings**.
+For AI writing and extraction, open **Connections & settings**. To begin with source discovery or your own material, skip ahead to creating a project.
 
 | Route | Configure |
 |---|---|
@@ -32,7 +34,7 @@ Give it a working title, a target length and a direction. Choose a mode delibera
 - **Nonfiction:** source-linked articles and essays.
 - **Polemic:** argument, satire and opinion that preserve your stated position.
 - **Fiction:** stories, character decisions, scenes and canon.
-- **Science:** scholarly searching, evidence appraisal and academic manuscripts.
+- **Science:** research protocols, evidence appraisal and academic manuscripts. Source searching is available in every mode.
 
 For an existing project, choose **current mode · Change**, select the mode and apply it. Sources, graph, voice, angles, outline and manuscript remain stored. Check the Creative brief and refresh affected generated work afterward; changing modes does not silently rewrite it. A title can be changed without changing the project’s identity or folder.
 
@@ -40,7 +42,9 @@ For an existing project, choose **current mode · Change**, select the mode and 
 
 In **Sources**, upload supported documents, paste text or import a public article URL. Choose the appropriate source role: **Evidence**, **Canon**, **Inspiration** or **Voice**. Review extracted text, especially PDFs and tables.
 
-For fiction, a premise and canon in the **Creative brief** can be enough to begin. Science starts at the **Research** desk; include retrieved papers to turn them into project evidence sources.
+To find material inside the app, choose **Sources → Find sources**, enter a topic and select **Search databases**. Search OpenAlex, PubMed, Semantic Scholar, arXiv, Crossref and Europe PMC, inspect a returned paper, then **Add to sources**. The retrieved abstract or metadata receives a normal source ID immediately. **Fetch open full text** is a separate step; an abstract is never labelled as a complete paper. Your uploads, Inbox imports and pasted material remain available alongside search. [Find sources →](https://github.com/AronAxe/GraphPaper/wiki/Find-Sources)
+
+**Smart search** adds optional JEV relevance judgments without requiring a writing model. **Plan search queries** is the separate action that uses your configured extraction/writing model. For fiction, a premise and canon in the **Creative brief** can be enough to begin. Science starts at the **Research** desk, where the same source search feeds its screening and manuscript workflow.
 
 For a reusable style, open **My voices** from the voice controls and use a saved voice, or add training pieces there and learn one. Existing learned profiles can be saved through **Your writing voice → Save as reusable voice** without retraining. [Voice graphs](https://github.com/AronAxe/GraphPaper/wiki/Reusable-Voice-Graphs).
 
@@ -48,7 +52,7 @@ The **Project folder** button opens the workspace in Explorer. Files dropped int
 
 ## 5. Explore, choose and structure
 
-For nonfiction, fiction or polemic, build the graph once from your material. An existing graph needs no rebuild just to use the v0.6 interface. Drag the background to orbit, Shift-drag to pan and scroll to zoom, or choose **2D**. Select a node or line to inspect and edit it; **Focus here** reduces clutter. Pin ideas you want to emphasize; exclude distractions. Then **Discover angles**. [Graph navigation, editing and undo](https://github.com/AronAxe/GraphPaper/wiki/Spatial-Graph-Studio).
+For nonfiction, fiction or polemic, build the graph once from your material using your configured extraction model. An existing graph needs no rebuild merely because the interface was upgraded. Drag the background to orbit, Shift-drag to pan and scroll to zoom, or choose **2D**. Select a node or line to inspect and edit it; **Focus here** reduces clutter. Pin ideas you want to emphasize; exclude distractions. Then **Discover angles**. [Graph navigation, editing and undo](https://github.com/AronAxe/GraphPaper/wiki/Spatial-Graph-Studio).
 
 Choose a suggested direction, edit its thesis or write your own. Develop an outline and review each section’s purpose, source assignments and word allocation before generating a full draft.
 

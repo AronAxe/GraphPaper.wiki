@@ -1,9 +1,9 @@
-> GraphPaper 0.9.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VOICE-GRAPHS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VOICE-GRAPHS.md)
+> GraphPaper 0.10.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VOICE-GRAPHS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VOICE-GRAPHS.md)
 
 # Reusable voice graphs and compact JEV decisions
 
-![Actual v0.6 voice library with a synthetic style example.](https://raw.githubusercontent.com/AronAxe/GraphPaper/main/docs/images/reusable-voice-v0.6.webp)
-*Actual v0.6 voice library with a synthetic style example. [Capture details](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour).*
+![Actual v0.10.0 voice library with a synthetic style example.](https://raw.githubusercontent.com/AronAxe/GraphPaper/main/docs/images/reusable-voice-v0.10.webp)
+*Actual v0.10.0 voice library with a synthetic style example. [Capture details](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour).*
 
 Create a voice once, name it, and apply it in any project. You do not need to upload or analyze the same writing repeatedly.
 

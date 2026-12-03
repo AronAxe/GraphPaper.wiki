@@ -1,9 +1,9 @@
-> GraphPaper 0.9.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GRAPH-STUDIO.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GRAPH-STUDIO.md)
+> GraphPaper 0.10.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GRAPH-STUDIO.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GRAPH-STUDIO.md)
 
 # The graph studio: ink, paper and space
 
-![Actual v0.9.0 graph workspace using the included illustrative example.](https://raw.githubusercontent.com/AronAxe/GraphPaper/main/docs/images/god-nodes-v0.9.webp)
-*Actual v0.9.0 graph workspace using the included illustrative example. [Capture details](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour).*
+![Actual v0.10.0 graph workspace using the included illustrative example.](https://raw.githubusercontent.com/AronAxe/GraphPaper/main/docs/images/god-nodes-v0.10.webp)
+*Actual v0.10.0 graph workspace using the included illustrative example. [Capture details](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour).*
 
 GraphPaper 0.9 combines charcoal/ink-blue surfaces, colored graph semantics and a **real scanned sheet of graph paper** in a cool gray sidebar. Fine pencil and eraser marks sit around the edges, with the grid visible behind clear controls. The sidebar asset is bundled locally; viewing it does not call an image service or require an internet connection. Attribution appears at the bottom of the sidebar and in the package's `ASSET-CREDITS.md`.
 

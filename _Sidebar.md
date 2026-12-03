@@ -20,6 +20,7 @@
 ### Studio guides
 
 - [Projects and Sources](https://github.com/AronAxe/GraphPaper/wiki/Projects-and-Sources)
+- [Find Sources](https://github.com/AronAxe/GraphPaper/wiki/Find-Sources)
 - [Spatial Graph Studio](https://github.com/AronAxe/GraphPaper/wiki/Spatial-Graph-Studio)
 - [Graph Exploration and JEV](https://github.com/AronAxe/GraphPaper/wiki/Graph-Exploration-and-JEV)
 - [System One](https://github.com/AronAxe/GraphPaper/wiki/System-One)
