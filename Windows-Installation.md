@@ -1,4 +1,4 @@
-> GraphPaper 0.8.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
+> GraphPaper 0.9.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/WINDOWS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/WINDOWS.md)
 
 # Windows installation and upgrades
 
@@ -31,7 +31,7 @@ Open the same project data directory; the redesign does not require re-extractio
 
 ## Source edition
 
-The source ZIP is intended for people who want the code or need to run it directly. It requires **Python 3.11+ with Tcl/Tk**; Python 3.12 or 3.13 is the conservative choice for the desktop dependency set.
+The source ZIP is intended for people who want the code or need to run it directly. It requires **Python 3.11.5 through 3.14 with Tcl/Tk**; Python 3.12 or 3.13 is the conservative choice for the desktop dependency set.
 
 Extract the complete repository and double-click **Open GraphPaper.vbs**. The first-run setup window offers **Install and open**. It downloads dependencies into a private environment under `%LOCALAPPDATA%\GraphPaper\runtime`, rather than modifying the global Python installation.
 

@@ -1,4 +1,4 @@
-> GraphPaper 0.8.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SYSTEM-ONE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SYSTEM-ONE.md)
+> GraphPaper 0.9.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SYSTEM-ONE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SYSTEM-ONE.md)
 
 # System One decision studio
 
