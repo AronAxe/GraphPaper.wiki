@@ -1,4 +1,4 @@
-> GraphPaper 0.10.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/INTEGRATIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/INTEGRATIONS.md)
+> GraphPaper 0.11.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/INTEGRATIONS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/INTEGRATIONS.md)
 
 # Integration reference
 

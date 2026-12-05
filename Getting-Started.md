@@ -1,4 +1,4 @@
-> GraphPaper 0.10.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GETTING-STARTED.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GETTING-STARTED.md)
+> GraphPaper 0.11.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GETTING-STARTED.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GETTING-STARTED.md)
 
 # Getting started
 

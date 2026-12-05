@@ -1,4 +1,4 @@
-> GraphPaper 0.10.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GRAPH-STUDIO.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GRAPH-STUDIO.md)
+> GraphPaper 0.11.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/GRAPH-STUDIO.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/GRAPH-STUDIO.md)
 
 # The graph studio: ink, paper and space
 

@@ -1,4 +1,4 @@
-> GraphPaper 0.10.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/EXPORTS-AND-APA.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/EXPORTS-AND-APA.md)
+> GraphPaper 0.11.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/EXPORTS-AND-APA.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/EXPORTS-AND-APA.md)
 
 # Exports, references and APA manuscripts
 
