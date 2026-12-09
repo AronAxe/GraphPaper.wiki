@@ -1,4 +1,4 @@
-> GraphPaper 0.11.2 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SOURCE-DISCOVERY.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SOURCE-DISCOVERY.md)
+> GraphPaper 0.12.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SOURCE-DISCOVERY.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SOURCE-DISCOVERY.md)
 
 # Find sources inside GraphPaper
 

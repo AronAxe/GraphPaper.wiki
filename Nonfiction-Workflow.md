@@ -1,4 +1,4 @@
-> GraphPaper 0.11.2 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/NONFICTION.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/NONFICTION.md)
+> GraphPaper 0.12.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/NONFICTION.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/NONFICTION.md)
 
 # Nonfiction workflow
 

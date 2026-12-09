@@ -1,4 +1,4 @@
-> GraphPaper 0.11.2 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/TROUBLESHOOTING.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/TROUBLESHOOTING.md)
+> GraphPaper 0.12.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/TROUBLESHOOTING.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/TROUBLESHOOTING.md)
 
 # Troubleshooting
 
@@ -36,6 +36,10 @@ For Codex sign-in problems, use its GraphPaper-specific sign-in controls and che
 A network timeout can represent a request the provider already processed. The app avoids assuming that an unobserved request was free. Repeated retries can incur additional charges.
 
 ## Graph studio and reusable voices
+
+**The graph is a dense pile and article titles are unreadable:** v0.12.0 opens existing graphs in a structured **Map**. Start with **Topics** or **Articles & sources**, then expand a group or article. Full titles and descriptions are readable before you enter the spatial **Connections** view. Use the breadcrumbs to go back, or search for an idea from any layer. No rebuild or source re-upload is required. The old manual node arrangement remains available in Connections.
+
+**An article has no abstract or an idea has no description:** the map displays the text already saved with your project. It labels a source excerpt as an excerpt and does not invent an abstract. Open the original source or edit the idea's Notes to add context. A document can be browsed even when no extracted ideas are linked to it.
 
 **A God node reports connections but looks isolated:** update to v0.11.2. Earlier overview selection could omit the hub's neighbours from the display budget, and the focus camera could move them outside the viewport after fitting them. The updated view prioritizes real connected neighbours and fits them with the hub. Its displayed counts distinguish visible relationships from the full saved graph. You do not need to rebuild the graph or upload sources again for this display correction.
 
