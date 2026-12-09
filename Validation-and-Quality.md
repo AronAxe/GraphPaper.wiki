@@ -1,4 +1,4 @@
-> GraphPaper 0.11.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/QUALITY.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/QUALITY.md)
+> GraphPaper 0.11.2 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/QUALITY.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/QUALITY.md)
 
 # Validation and quality
 

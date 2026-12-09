@@ -1,10 +1,10 @@
-> GraphPaper 0.11.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
+> GraphPaper 0.11.2 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/README.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/README.md)
 
 # GraphPaper documentation
 
 **Connect your sources. Find your angle. Write in your own voice.**
 
-These guides cover **GraphPaper 0.11.1**. Import an existing Word, Markdown or PDF article, continue editing its draft, and look up its existing citations. Search six research databases from any project, inspect returned papers, and add them directly to Sources. OpenAlex supplies keyword and meaning search; optional JEV assesses relevance and guides a bounded follow-up. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [Release notes](https://github.com/AronAxe/GraphPaper/blob/main/docs/RELEASE-0.11.1.md) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour)
+These guides cover **GraphPaper 0.11.2**. Import an existing Word, Markdown or PDF article, continue editing its draft, and look up its existing citations. Search six research databases from any project, inspect returned papers, and add them directly to Sources. OpenAlex supplies keyword and meaning search; optional JEV assesses relevance and guides a bounded follow-up. [Download for Windows](https://github.com/AronAxe/GraphPaper/releases/latest) · [Release notes](https://github.com/AronAxe/GraphPaper/blob/main/docs/RELEASE-0.11.2.md) · [See the interface](https://github.com/AronAxe/GraphPaper/wiki/Visual-Tour)
 
 ## Start here
 
