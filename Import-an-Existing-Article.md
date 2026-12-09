@@ -1,4 +1,4 @@
-> GraphPaper 0.11.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/IMPORT-ARTICLE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/IMPORT-ARTICLE.md)
+> GraphPaper 0.11.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/IMPORT-ARTICLE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/IMPORT-ARTICLE.md)
 
 # Continue an existing article
 
