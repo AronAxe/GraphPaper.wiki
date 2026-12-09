@@ -1,4 +1,4 @@
-> GraphPaper 0.12.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SECURITY.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SECURITY.md)
+> GraphPaper 0.12.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/SECURITY.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/SECURITY.md)
 
 # Privacy and security
 
