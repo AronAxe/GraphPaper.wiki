@@ -1,4 +1,4 @@
-> GraphPaper 0.12.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/AGENT-MCP.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/AGENT-MCP.md)
+> GraphPaper 0.13.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/AGENT-MCP.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/AGENT-MCP.md)
 
 # Connect an AI agent to GraphPaper
 

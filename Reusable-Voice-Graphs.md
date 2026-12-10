@@ -1,4 +1,4 @@
-> GraphPaper 0.12.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VOICE-GRAPHS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VOICE-GRAPHS.md)
+> GraphPaper 0.13.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VOICE-GRAPHS.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VOICE-GRAPHS.md)
 
 # Reusable voice graphs and compact JEV decisions
 

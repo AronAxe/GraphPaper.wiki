@@ -1,4 +1,4 @@
-> GraphPaper 0.12.1 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VOICE-AND-PROSE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VOICE-AND-PROSE.md)
+> GraphPaper 0.13.0 · [Documentation source](https://github.com/AronAxe/GraphPaper/blob/main/docs/VOICE-AND-PROSE.md) · [Suggest an edit](https://github.com/AronAxe/GraphPaper/edit/main/docs/VOICE-AND-PROSE.md)
 
 # Author voice, Humanize and Deslop
 
